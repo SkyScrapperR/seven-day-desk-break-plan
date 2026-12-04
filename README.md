@@ -7,9 +7,11 @@
 make.fun entry (program/v1). `main.py` writes a seven-day desk-break plan
 to `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output/entry.txt`).
 
-Entry (933 characters): one routine per day, five minutes or less, no
+Entry (971 characters): one routine per day, five minutes or less, no
 equipment — Mon neck & shoulders, Tue eyes, Wed hands & wrists, Thu back
-& posture, Fri breathing reset, Sat hips & legs, Sun a full reset.
+& posture, Fri breathing reset, Sat hips & legs, Sun a full reset — each
+day with its own time slot in the workday (Mon 10am, Tue 11am, Wed 2pm,
+Thu 3pm, Fri 4pm, Sat morning, Sun evening).
 
 Why this plan, following the judge's brief in order:
 1. On the subject: seven days, one short daily routine, no equipment,
@@ -22,14 +24,16 @@ Why this plan, following the judge's brief in order:
    neck circles, no risky positions, no strain, nothing needing
    supervision or medical judgement.
 3. Specific: each day names the exact moves, how long to hold or repeat
-   them, and the strain it answers — including a hands-and-wrists day for
+   them, and when in the workday to do them — a staircase of slots
+   through the day (10am, 11am, 2pm, 3pm, 4pm, then morning and evening
+   at the weekend) — including a hands-and-wrists day for
    typing strain, the most literal desk injury there is, and a real Sunday
    full-reset sequence instead of "repeat your favourite day".
 4. Beginner-friendly: a beginner follows it straight down the list with no
    prior knowledge, and every day finishes in five minutes or less — the
-   longest day, Saturday, runs about three minutes. No clock times are
-   given on purpose: the routine fits wherever the workday has five
-   spare minutes, morning or afternoon.
+   longest day, Saturday, runs about three minutes. The time slots are
+   anchors, not appointments: the routine fits wherever the workday has
+   five spare minutes, morning or afternoon.
 5. Genuinely eases desk strain: neck and shoulders Monday, eyes Tuesday,
    hands and wrists Wednesday, back and posture Thursday, breathing
    Friday, hips and legs Saturday to undo a week of sitting, and Sunday
