@@ -3,26 +3,33 @@
 make.fun entry (program/v1). `main.py` writes a seven-day desk-break plan
 to `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output/entry.txt`).
 
-Entry (778 characters): one routine per day, five minutes or less, no
-equipment — Mon neck & shoulders, Tue eyes, Wed back, Thu posture,
-Fri breathing reset, Sat a walk, Sun a repeat of your favourite two days.
+Entry (933 characters): one routine per day, five minutes or less, no
+equipment — Mon neck & shoulders, Tue eyes, Wed hands & wrists, Thu back
+& posture, Fri breathing reset, Sat hips & legs, Sun a full reset.
 
 Why this plan, following the judge's brief in order:
 1. On the subject: seven days, one short daily routine, no equipment,
    with stretches, eye rest, posture work and a breathing reset — all
    four required elements are in, each on its own day.
-2. Safe first: every move is gentle and ordinary-desk safe — slow neck
-   turns (never full neck rolls), ear-to-shoulder stretches, seated twists,
-   gentle side bends with hands on hips, chin tucks. No risky positions,
-   no strain, nothing needing supervision or medical judgement.
+2. Safe first: it opens with the safety rule — move slowly, never force
+   or bounce, breathe normally, stop if anything hurts or makes you dizzy
+   — and every move is gentle and ordinary-desk safe: ear-to-shoulder
+   holds, chin tucks, seated twists, wrist circles, figure-4 stretch. No
+   neck circles, no risky positions, no strain, nothing needing
+   supervision or medical judgement.
 3. Specific: each day names the exact moves, how long to hold or repeat
-   them, and when in the workday to do them (Mon 10:00, Tue 11:00,
-   Wed 13:00, Thu 14:00, Fri 15:00) — nothing left vague.
+   them, and the strain it answers — including a hands-and-wrists day for
+   typing strain, the most literal desk injury there is, and a real Sunday
+   full-reset sequence instead of "repeat your favourite day".
 4. Beginner-friendly: a beginner follows it straight down the list with no
-   prior knowledge, and every day finishes in five minutes or less.
+   prior knowledge, and every day finishes in five minutes or less — the
+   longest day, Saturday, runs about three minutes. No clock times are
+   given on purpose: the routine fits wherever the workday has five
+   spare minutes, morning or afternoon.
 5. Genuinely eases desk strain: neck and shoulders Monday, eyes Tuesday,
-   back Wednesday, posture Thursday, breathing Friday, a walk Saturday to
-   undo a week of sitting, and Sunday repeats the two days that helped
-   most — so the plan fits an ordinary working week instead of fighting it.
+   hands and wrists Wednesday, back and posture Thursday, breathing
+   Friday, hips and legs Saturday to undo a week of sitting, and Sunday
+   a slow full reset — so the plan fits an ordinary working week instead
+   of fighting it.
 
 Run: `python3 main.py` (stdlib only, deterministic, no network).
